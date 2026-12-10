@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://eberworks.com/</loc></url>
   <url><loc>https://eberworks.com/services/</loc></url>
+  <url><loc>https://eberworks.com/business-tools/</loc></url>
+  <url><loc>https://eberworks.com/automations/</loc></url>
+  <url><loc>https://eberworks.com/data-reporting/</loc></url>
   <url><loc>https://eberworks.com/about/</loc></url>
   <url><loc>https://eberworks.com/contact/</loc></url>
 </urlset>
