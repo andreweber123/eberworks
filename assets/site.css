@@ -1,16 +1,17 @@
 /* Eber Works — site styles
-   Palette: granite, snowfield, spruce, aspen, lichen, sky */
+   Palette: red, white, and blue with greys.
+   (Token names kept from v1: --spruce is now navy, --aspen is now red.) */
 :root {
-  --granite: #23272b;
-  --granite-2: #3a4046;
-  --snow: #f5f7f6;
+  --granite: #24282e;
+  --granite-2: #3d434b;
+  --snow: #f6f7f9;
   --white: #ffffff;
-  --spruce: #1e4a3c;
-  --spruce-2: #2c6553;
-  --aspen: #e9b21c;
-  --lichen: #c9d3cc;
-  --sky: #dce8f0;
-  --muted: #5b646b;
+  --spruce: #1f3a6b;
+  --spruce-2: #2b4f8e;
+  --aspen: #c8312b;
+  --lichen: #d3d8df;
+  --sky: #dfe6f0;
+  --muted: #5d6570;
 
   --wide: "Archivo", system-ui, sans-serif;
   --step--1: 0.875rem;
@@ -42,7 +43,7 @@ a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--aspen); outline-offset: 3px; border-radius: 2px; }
 
 .wrap { max-width: var(--page); margin: 0 auto; padding: 0 var(--gutter); }
-.skip { position: absolute; left: -999px; top: 0; background: var(--aspen); color: var(--granite); padding: .6rem 1rem; z-index: 10; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--aspen); color: var(--white); padding: .6rem 1rem; z-index: 10; }
 .skip:focus { left: 1rem; top: 1rem; }
 
 /* Type */
@@ -104,7 +105,7 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 .section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .section.tint { background: var(--white); border-top: 1px solid var(--lichen); border-bottom: 1px solid var(--lichen); }
 .section.dark { background: var(--spruce); color: var(--snow); }
-.section.dark a { color: var(--aspen); }
+.section.dark a { color: var(--white); }
 .section.dark .muted, .section.dark .lede { color: var(--sky); }
 .section-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: end; margin-bottom: clamp(2rem, 5vw, 3.25rem); }
 .section-head p { margin: 0; }
@@ -168,7 +169,7 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 form { display: grid; gap: 1rem; margin-top: 1.5rem; }
 label { font-weight: 650; font-size: .95rem; display: grid; gap: .35rem; }
 input, select, textarea { font: inherit; font-size: 1rem; padding: .75rem .85rem; border: 1.5px solid var(--lichen); border-radius: 6px; background: var(--snow); color: var(--granite); width: 100%; }
-input:focus, select:focus, textarea:focus { border-color: var(--spruce); outline: none; box-shadow: 0 0 0 3px rgba(233, 178, 28, .45); }
+input:focus, select:focus, textarea:focus { border-color: var(--spruce); outline: none; box-shadow: 0 0 0 3px rgba(200, 49, 43, .35); }
 textarea { min-height: 9rem; resize: vertical; }
 form .btn { justify-self: start; cursor: pointer; font-size: 1rem; }
 .hint { font-size: var(--step--1); color: var(--muted); margin: 0; }
@@ -206,3 +207,8 @@ form .btn { justify-self: start; cursor: pointer; font-size: 1rem; }
   .about-intro { grid-template-columns: 1fr; }
   .portrait { max-width: 220px; }
 }
+
+/* Red button for use on navy */
+.btn.red { background: var(--aspen); border-color: var(--aspen); color: var(--white); }
+.btn.red:hover { background: #a92721; border-color: #a92721; }
+.section.dark .btn.red { color: var(--white); }
