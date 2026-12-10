@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Eber Works</title>
+<meta name="description" content="Tell Eber Works what's slowing your business down. Free first call, in person in Summit County or remote anywhere.">
+<link rel="canonical" href="https://eberworks.com/contact/">
+<meta property="og:title" content="Contact — Eber Works">
+<meta property="og:description" content="Tell Eber Works what's slowing your business down. Free first call, in person in Summit County or remote anywhere.">
+<meta property="og:url" content="https://eberworks.com/contact/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="30" height="30">Eber Works</a>
+    <nav class="nav" aria-label="Main"><a href="/services/">Services</a><a href="/work/ski-doctor/">Work</a><a href="/about/">About</a><a class="btn" href="/contact/">Start a project</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <h1>Tell me what's slowing you down.</h1>
+    <p class="lede">The first call is free. You'll leave it with a clear idea of what to fix first, whether or not we work together.</p>
+  </div>
+</section>
+
+<section class="section tint" style="padding-top:clamp(2.5rem,6vw,4rem)">
+  <div class="wrap two">
+    <div class="contact-card">
+      <h2 style="font-size:var(--step-2)">Send a note</h2>
+      <p class="hint">This opens your email app with your answers filled in.</p>
+      <form id="contact">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Business name<input name="business" autocomplete="organization"></label>
+        <label>Where you're based<input name="where" placeholder="Town, or remote"></label>
+        <label>What do you want help with?
+          <select name="need">
+            <option>Website</option>
+            <option>Appointment scheduling</option>
+            <option>Estimates and quotes</option>
+            <option>Invoicing</option>
+            <option>Data analytics and dashboards</option>
+            <option>Automations</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <label>What's taking up too much of your week?<textarea name="details" required></textarea></label>
+        <button class="btn" type="submit">Open email</button>
+      </form>
+    </div>
+
+    <aside class="aside">
+      <h3>Or email directly</h3>
+      <p><a class="big-link" href="mailto:andrew@eberworks.com">andrew@eberworks.com</a></p>
+      <dl>
+        <dt>Response time</dt>
+        <dd>Usually within one business day</dd>
+        <dt>In person</dt>
+        <dd>Summit County and along I-70 to Denver</dd>
+        <dt>Remote</dt>
+        <dd>Video call and screen share, anywhere</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+<script>
+document.getElementById('contact').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = new FormData(this);
+  var subject = 'Eber Works inquiry: ' + f.get('need') + (f.get('business') ? ' for ' + f.get('business') : '');
+  var body = 'Name: ' + f.get('name') + '\nBusiness: ' + f.get('business') + '\nBased in: ' + f.get('where') +
+    '\nHelp with: ' + f.get('need') + '\n\n' + f.get('details');
+  window.location.href = 'mailto:andrew@eberworks.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="30" height="30">Eber Works</a>
+      <p>Business systems for Colorado small businesses.</p>
+      <p>Silverthorne, Colorado · Remote anywhere</p>
+    </div>
+    <div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="/services/">Services</a><a href="/work/ski-doctor/">Work</a><a href="/about/">About</a><a href="/contact/">Contact</a>
+      </nav>
+      <p style="margin-top:1rem"><a href="mailto:andrew@eberworks.com">andrew@eberworks.com</a></p>
+      <p>© <span data-year>2026</span> Eber Works LLC</p>
+    </div>
+  </div>
+</footer>
+<script>document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+</body>
+</html>
