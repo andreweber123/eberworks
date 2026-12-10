@@ -14,21 +14,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/mark.svg?v=3" alt="" width="30" height="30">Eber Works</a>
-    <nav class="nav" aria-label="Main"><a href="/services/">Services</a><a href="/work/ski-doctor/">Work</a><a href="/about/">About</a><a class="btn" href="/contact/">Start a project</a></nav>
+    <nav class="nav" aria-label="Main"><a href="/services/">Services</a><a href="/#ai">AI</a><a href="/work/ski-doctor/">Work</a><a href="/about/">About</a><a class="btn red" href="/contact/">Free Systems Map</a></nav>
   </div>
 </header>
 <main id="main">
 <section class="page-head">
   <div class="wrap">
+    <p class="kicker">Free Systems Map</p>
     <h1>Tell me what's slowing you down.</h1>
-    <p class="lede">The first call is free. You'll leave it with a clear idea of what to fix first, whether or not we work together.</p>
+    <p class="lede">Start with a free Systems Map: about 45 minutes on how a job moves through your business, then a written map of what to fix first. It's yours to keep, whether or not we work together.</p>
   </div>
 </section>
 
@@ -49,11 +50,13 @@
             <option>Invoicing</option>
             <option>Data analytics and dashboards</option>
             <option>Automations</option>
+            <option>AI integration</option>
+            <option>Email, CRM, or other tech setup</option>
             <option>Not sure yet</option>
           </select>
         </label>
         <label>What's taking up too much of your week?<textarea name="details" required></textarea></label>
-        <button class="btn" type="submit">Open email</button>
+        <button class="btn red" type="submit">Request my Systems Map</button>
       </form>
     </div>
 
@@ -75,7 +78,7 @@
 document.getElementById('contact').addEventListener('submit', function (e) {
   e.preventDefault();
   var f = new FormData(this);
-  var subject = 'Eber Works inquiry: ' + f.get('need') + (f.get('business') ? ' for ' + f.get('business') : '');
+  var subject = 'Systems Map request: ' + f.get('need') + (f.get('business') ? ' for ' + f.get('business') : '');
   var body = 'Name: ' + f.get('name') + '\nBusiness: ' + f.get('business') + '\nBased in: ' + f.get('where') +
     '\nHelp with: ' + f.get('need') + '\n\n' + f.get('details');
   window.location.href = 'mailto:andrew@eberworks.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
@@ -87,8 +90,8 @@ document.getElementById('contact').addEventListener('submit', function (e) {
   <div class="wrap">
     <div>
       <a class="brand" href="/"><img src="/assets/mark.svg?v=3" alt="" width="30" height="30">Eber Works</a>
-      <p>Business systems for Colorado small businesses.</p>
-      <p>Silverthorne, Colorado · Remote anywhere</p>
+      <p>Technology and AI for small businesses.</p>
+      <p>Based out of Colorado. Working with businesses anywhere.</p>
     </div>
     <div>
       <nav class="foot-nav" aria-label="Footer">
@@ -99,6 +102,6 @@ document.getElementById('contact').addEventListener('submit', function (e) {
     </div>
   </div>
 </footer>
-<script>document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script src="/assets/site.js?v=4" defer></script>
 </body>
 </html>
