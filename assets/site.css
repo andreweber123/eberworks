@@ -196,3 +196,13 @@ form .btn { justify-self: start; cursor: pointer; font-size: 1rem; }
   .nav { gap: .9rem; }
   .nav .btn { display: none; }
 }
+
+/* About page intro with portrait */
+.about-intro { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: clamp(1.75rem, 5vw, 4rem); align-items: center; }
+.about-intro h1 { max-width: 14ch; }
+.portrait { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; border: 1px solid var(--lichen); background: var(--granite); }
+.aside dd + dd { margin-top: .25rem; }
+@media (max-width: 720px) {
+  .about-intro { grid-template-columns: 1fr; }
+  .portrait { max-width: 220px; }
+}
