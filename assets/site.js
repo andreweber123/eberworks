@@ -19,11 +19,11 @@
   var box = document.getElementById('toasts');
   if (box) {
     var items = [
-      ['bg-navy', '+', 'New booking', 'House call, Frisco, Sat 9:00'],
-      ['bg-green', '$', 'Invoice #1042 paid', '$130 by card'],
-      ['bg-red', 'Q', 'Quote approved', 'Corporate event, $1,850'],
-      ['bg-ink', '★', 'Review request sent', 'After job #318'],
-      ['bg-navy', '☎', 'Missed call texted back', 'Booking link sent']
+      ['bg-navy', '+', 'New job booked', 'Furnace tune-up, Dillon, Thu 8:30'],
+      ['bg-green', '$', 'Paid in Square', 'Invoice #1042, $185 by card'],
+      ['bg-red', 'E', 'Estimate approved', 'Water heater install, $1,850'],
+      ['bg-ink', '\u2605', 'Review request sent', 'After job #318'],
+      ['bg-navy', '\u260E', 'Missed call texted back', 'Booking link sent']
     ];
     var make = function (it) {
       var el = document.createElement('div');
@@ -50,11 +50,11 @@
   var chat = document.getElementById('chat');
   if (chat) {
     var script = [
-      ['user', 'Hi! Do you do house calls in Frisco? Looking for this Saturday.'],
-      ['bot', 'Yes, Frisco is in our service area. Saturday has these openings:', ['9:00', '11:30', '1:00']],
-      ['user', '1:00 works. Two snowboards, both need a full tune.'],
-      ['bot', 'Booked: Saturday at 1:00 in Frisco, two full tunes. A confirmation is on its way to your email, and you’ll get a reminder Friday.'],
-      ['sys', 'Booking created and added to the calendar']
+      ['user', 'Hi! Do you do furnace tune-ups in Frisco? Hoping for this Thursday.'],
+      ['bot', 'Yes, Frisco is in our service area. A furnace tune-up is $149. Thursday has these openings:', ['8:30', '11:00', '1:00']],
+      ['user', '1:00 works. It\u2019s a gas furnace, about 10 years old.'],
+      ['bot', 'Booked: Thursday at 1:00 in Frisco for a gas furnace tune-up. A confirmation is on its way, and your invoice will come from Square when the job is done.'],
+      ['sys', 'Job booked and added to the schedule']
     ];
     var add = function (row) {
       var d = document.createElement('div');
